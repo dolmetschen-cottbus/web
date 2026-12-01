@@ -1895,7 +1895,7 @@ html { scrollbar-color: #3a434b var(--bg); }
 
 /* ==========================================================================
    Feiertags-Grafiken im Startbereich (hero-art.js, nur an diesen Tagen):
-   Halloween 31.10.–2.11. – Kürbis · Advent bis 26.12. – Adventskranz · 31.12.–5.1. – Sektgläser + Feuerwerk
+   Halloween 31.10.–2.11. – Kürbis · Adventssonntage und 24.–26.12. – Adventskranz · 31.12.–5.1. – Sektgläser + Feuerwerk
    Markup erzeugt _planung/tmp/feier_arts.py
    ========================================================================== */
 [data-art="pumpkin"] .pumpkin,
